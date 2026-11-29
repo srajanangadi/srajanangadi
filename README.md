@@ -1,7 +1,7 @@
 # 👋 Hi, I'm Srajankumar
 
 <p align="center">
-  <h2>Software Developer and Analyst</h2>
+  <h2>Analyst and Software Developer</h2>
 </p>
 
 ---
@@ -11,8 +11,6 @@
 🎓 **MBA**+**BCA** Graduate
 
 📊 Interested in **Software Development and Business Analysis**
-
-🧠 Currently learning **FastAPI WebFramework**
 
 💻 Building projects using **Python and Data Science tools**
 
